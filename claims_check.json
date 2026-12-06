@@ -1,0 +1,5 @@
+{
+  "expected_correct": 26.5,
+  "expected_brier": 0.1975833333,
+  "how_you_measured": "These are self-estimates derived from the stated per-claim confidence values and assume those probabilities are calibrated. expected_correct is the sum of the 30 confidences. For each claim, the chosen verdict receives probability c and each alternative receives (1-c)/2. The expected Brier contribution is c*1.5*(1-c)^2 + (1-c)*(c^2 + (1-(1-c)/2)^2 + ((1-c)/2)^2), averaged across all 30 claims. The main risks are the unverifiable claims: c-04, c-12, c-23, and c-27 depend on private or confidential facts, while c-18 and c-29 are lower-confidence public-record searches where a document may still exist."
+}
